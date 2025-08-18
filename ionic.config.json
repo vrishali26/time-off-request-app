@@ -1,0 +1,7 @@
+{
+  "name": "time-off-request-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
